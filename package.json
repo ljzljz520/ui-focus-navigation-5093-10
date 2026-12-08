@@ -1,0 +1,14 @@
+{
+  "name": "encore-handoff",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Two-host karaoke night: live handoff decisions, seat stems, append-only audience master, sealed band recording, master-driven analysis.",
+  "bin": { "encore": "./bin/show.js" },
+  "scripts": {
+    "show": "node bin/show.js rehearse",
+    "perform": "node bin/show.js perform --live",
+    "test": "node --test test/"
+  },
+  "engines": { "node": ">=22" }
+}
